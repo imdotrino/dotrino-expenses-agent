@@ -20,6 +20,12 @@ Uso para quien no programa: [wiki.dotrino.com/apps/gastos/#correo](https://wiki.
 
 ## Instalar y poner en marcha
 
+Los paquetes `@dotrino/*` no están en npmjs: salen del registro de Dotrino. Díselo a npm una vez por máquina:
+
+```bash
+npm config set @dotrino:registry https://dotrino-deps.s3.amazonaws.com/npm/
+```
+
 ```bash
 # 1. En el PC de tu bóveda: una invitación que deja leer el cajón «expenses»
 dotrino-vault pair --service expenses --scope sign
