@@ -7,8 +7,9 @@ export const DEFAULT_PROXY = 'wss://proxy.dotrino.com'
 /**
  * Quién es este aparato ante su bóveda, sacado del enlace.
  * @param {import('@dotrino/remote-agent/link').AgentLink} link
- * @returns {{ proxyUrl: string, masterPubkey: string, device: unknown, cert: unknown }}
+ * El acta va también: dice a qué bóvedas se sella la petición (sin ella, desde el 2026-12-15, no sale).
+ * @returns {{ proxyUrl: string, masterPubkey: string, device: unknown, cert: unknown, acta: unknown }}
  */
 export function vaultIdentity (link) {
-  return { proxyUrl: link.proxy || DEFAULT_PROXY, masterPubkey: link.iss, device: link.device, cert: link.cert }
+  return { proxyUrl: link.proxy || DEFAULT_PROXY, masterPubkey: link.iss, device: link.device, cert: link.cert, acta: link.actaTrusted === true ? link.acta : null }
 }

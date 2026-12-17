@@ -1,6 +1,6 @@
 {
   "name": "@dotrino/expenses-agent",
-  "version": "0.3.1",
+  "version": "0.3.2",
   "description": "El agente de Expenses en tu PC: lee los avisos del banco de tu buzón (IMAP) y se los pasa a expenses.dotrino.com por una sesión cifrada. Las credenciales viven en tu bóveda. Ecosistema Dotrino.",
   "type": "module",
   "bin": {
@@ -38,9 +38,11 @@
     "privacy"
   ],
   "dependencies": {
-    "@dotrino/remote-agent": "0.45.0",
+    "@dotrino/identity": "0.146.3",
+    "@dotrino/proxy-client": "0.77.0",
+    "@dotrino/remote-agent": "0.66.0",
     "@dotrino/update": "0.19.0",
-    "@dotrino/vault": "0.124.0",
+    "@dotrino/vault": "0.131.7",
     "imapflow": "2.9.0",
     "mailparser": "3.12.2"
   },
